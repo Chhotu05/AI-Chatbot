@@ -1,0 +1,71 @@
+
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hello",
+        "hi",
+        "hey",
+        "good morning",
+        "how are you"
+      ],
+      "responses": [
+        "Hello! How can I help you?",
+        "Hi! Nice to meet you!"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you later",
+        "see you"
+      ],
+      "responses": [
+        "Goodbye! Have a nice day.",
+        "See you again!"
+      ]
+    },
+    {
+      "tag": "python",
+      "patterns": [
+        "what is python",
+        "explain python",
+        "tell me about python",
+        "python language"
+      ],
+      "responses": [
+        "Python is a popular programming language.",
+        "Python is used in AI, Machine Learning and web development."
+      ]
+    },
+    {
+      "tag": "ai",
+      "patterns": [
+        "what is AI",
+        "explain artificial intelligence",
+        "what is artificial intelligence",
+        "tell me about AI"
+      ],
+      "responses": [
+        "AI stands for Artificial Intelligence.",
+        "AI enables computers to perform tasks that normally require human intelligence."
+      ]
+    },
+    {
+      "tag": "machine_learning",
+      "patterns": [
+        "what is machine learning",
+        "explain machine learning",
+        "what is ML",
+        "tell me about ML"
+      ],
+      "responses": [
+        "Machine Learning allows computers to learn from data.",
+        "Machine Learning is a branch of Artificial Intelligence."
+      ]
+    }
+  ]
+}
